@@ -1,5 +1,7 @@
 # Demo · Lunar Tide
 
+[![Download on sloppack](https://sloppack.github.io/badge.svg)](https://sloppack.github.io/apps/sloppack/sloppack-example-typescript/)
+
 A topographic field of waves. A small interactive typescript example in the [sloppack](https://sloppack.github.io/) art series.
 
 [Open the artwork](https://sloppack.github.io/sloppack-example-typescript/) · Move **Tide** and save a standalone SVG print.
