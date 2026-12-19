@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="web-application">
+  <id>io.github.sloppack.DemoTypeScript</id>
+  <name>Demo · Lunar Tide</name>
+  <metadata_license>CC0-1.0</metadata_license>
+  <developer id="io.github.sloppack"><name>sloppack</name></developer>
+  <summary>TypeScript · A topographic field of waves</summary>
+  <summary xml:lang="de">TypeScript · Eine Landschaft aus Wellenlinien</summary>
+  <summary xml:lang="es">TypeScript · Un paisaje de ondas</summary>
+  <summary xml:lang="fr">TypeScript · Un paysage de vagues</summary>
+  <description>
+    <p>Explore this TypeScript demo in your browser. Adjust the slider to change the composition, then save your own SVG print.</p>
+    <p xml:lang="de">Öffne diese Demo mit TypeScript im Browser. Verändere die Komposition mit dem Schieberegler und speichere dein Bild als SVG.</p>
+    <p xml:lang="es">Abre esta demo de TypeScript en tu navegador. Modifica la composición con el control deslizante y guarda tu obra en SVG.</p>
+    <p xml:lang="fr">Ouvrez cette démo TypeScript dans votre navigateur. Modifiez la composition avec le curseur et enregistrez votre création au format SVG.</p>
+  </description>
+  <launchable type="url">https://sloppack.github.io/sloppack-example-typescript/</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Lunar Tide · TypeScript</caption>
+      <image type="source">https://raw.githubusercontent.com/sloppack/sloppack-example-typescript/f346b08232e79ef7d1fb39462b2e9facfe1807d8/preview.png</image>
+    </screenshot>
+  </screenshots>
+</component>

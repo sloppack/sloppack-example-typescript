@@ -1,4 +1,4 @@
-# Lunar Tide
+# Demo · Lunar Tide
 
 A topographic field of waves. A small interactive typescript example in the [sloppack](https://sloppack.github.io/) art series.
 
