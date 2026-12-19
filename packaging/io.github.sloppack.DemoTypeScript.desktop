@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Lunar Tide
+Comment=Interactive TypeScript art demo from sloppack
+Exec=io.github.sloppack.DemoTypeScript
+Icon=io.github.sloppack.DemoTypeScript
+Categories=Graphics;
+Terminal=false
