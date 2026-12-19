@@ -1,0 +1,13 @@
+{
+  "name": "sloppack-example-typescript",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit --strict --target es2022 art.ts && vite build --base=./"
+  },
+  "dependencies": {
+    "vite": "8.4.4",
+    "typescript": "7.1.2"
+  }
+}
